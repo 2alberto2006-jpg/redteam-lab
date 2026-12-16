@@ -7,9 +7,9 @@ Laboratorio personal de red team montado en VMware. Ataco máquinas vulnerables 
 | Máquina | Sistema | Función |
 |---|---|---|
 | KALI | Kali Linux 2026.3 | Atacante |
-| MEDICITA | Ubuntu Server 24.04 + Docker | Objetivo |
+| MEDICITA | Docker Desktop en Windows | Objetivo |
 
-Virtualización: VMware Workstation Pro 26H1. Red solo anfitrión, sin salida a internet durante los ataques.
+Virtualización: VMware Workstation Pro 26H1. El objetivo solo es accesible desde la red de VMware.
 
 ## Objetivos
 
