@@ -1,0 +1,20 @@
+# Nmap 7.991 scan initiated Thu Dec 17 03:29:52 2026 as: /usr/lib/nmap/nmap --privileged -sV -p 5000,5432,2375 -oN /home/kali/redteam-lab/recon/nmap-servicios.txt 192.168.192.1
+Nmap scan report for 192.168.192.1
+Host is up (0.00014s latency).
+
+PORT     STATE SERVICE    VERSION
+2375/tcp open  docker     Docker 29.9.3
+5000/tcp open  http       Werkzeug httpd 2.0.1 (Python 3.11.18)
+5432/tcp open  postgresql PostgreSQL DB
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port5432-TCP:V=7.991%I=7%D=12/17%Time=6B239D87%P=x86_64-pc-linux-gnu%r(
+SF:SMBProgNeg,90,"E\0\0\0\x8fSFATAL\0VFATAL\0C0A000\0Munsupported\x20front
+SF:end\x20protocol\x2065363\.19778:\x20server\x20supports\x203\.0\x20to\x2
+SF:03\.2\0Fbackend_startup\.c\0L767\0RProcessStartupPacket\0\0")%r(Kerbero
+SF:s,90,"E\0\0\0\x8fSFATAL\0VFATAL\0C0A000\0Munsupported\x20frontend\x20pr
+SF:otocol\x2027265\.28208:\x20server\x20supports\x203\.0\x20to\x203\.2\0Fb
+SF:ackend_startup\.c\0L767\0RProcessStartupPacket\0\0");
+MAC Address: 00:50:56:C0:00:08 (VMware)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Thu Dec 17 03:30:19 2026 -- 1 IP address (1 host up) scanned in 26.80 seconds

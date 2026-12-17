@@ -1,0 +1,1 @@
+<h1>MediCita</h1><p>Portal de citas medicas (laboratorio de practicas).</p><ul><li>POST /login (usuario, password)</li><li>POST /registro (usuario, password, rol)</li><li>GET /buscar?medico=...</li><li>GET /api/cita/&lt;id&gt;</li><li>GET /admin/panel</li><li>GET /saludo?nombre=...</li><li>GET /descargar?fichero=...</li><li>GET /api/preview?url=...</li><li>GET /config</li></ul>
