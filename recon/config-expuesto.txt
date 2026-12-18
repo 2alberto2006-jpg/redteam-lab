@@ -1,0 +1,14 @@
+{
+  "DATABASE_URL": "postgres://medicita_admin:Admin1234@db:5432/medicita", 
+  "DB_PASSWORD": "Admin1234", 
+  "GPG_KEY": "A035C8C19219BA821ECEA86B64E628F8D684696D", 
+  "HOME": "/root", 
+  "HOSTNAME": "6d9b7c0498ae", 
+  "LANG": "C.UTF-8", 
+  "PATH": "/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin", 
+  "PYTHON_SHA256": "9120e0a653868f6e3698d36cdd99e5a58903ec9469e448f21d98f7b16d8fa290", 
+  "PYTHON_VERSION": "3.11.18", 
+  "SECRET_KEY": "medicita-super-secret-key-2024", 
+  "WERKZEUG_RUN_MAIN": "true", 
+  "WERKZEUG_SERVER_FD": "3"
+}

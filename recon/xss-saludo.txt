@@ -1,0 +1,1 @@
+<h1>Hola PRUEBA_XSS_123</h1><p>Bienvenido a MediCita.</p>

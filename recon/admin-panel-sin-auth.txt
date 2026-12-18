@@ -1,0 +1,30 @@
+[
+  {
+    "email": "admin@medicita.local", 
+    "id": 1, 
+    "password": "SuperPass2024!", 
+    "rol": "admin", 
+    "usuario": "admin"
+  }, 
+  {
+    "email": "garcia@medicita.local", 
+    "id": 2, 
+    "password": "garcia123", 
+    "rol": "medico", 
+    "usuario": "dra.garcia"
+  }, 
+  {
+    "email": "ana@correo.local", 
+    "id": 3, 
+    "password": "paciente1", 
+    "rol": "paciente", 
+    "usuario": "paciente1"
+  }, 
+  {
+    "email": "luis@correo.local", 
+    "id": 4, 
+    "password": "qwerty", 
+    "rol": "paciente", 
+    "usuario": "paciente2"
+  }
+]
