@@ -15,7 +15,6 @@ Virtualización: VMware Workstation Pro 26H1. El objetivo solo es accesible desd
 
 - [x] MediCita (aplicación web de citas médicas en contenedores)
 - [x] OWASP Juice Shop (reto de login con SQL injection)
-- [ ] Metasploitable 2 (pendiente, opcional)
 
 ## Resumen de hallazgos (MediCita)
 
