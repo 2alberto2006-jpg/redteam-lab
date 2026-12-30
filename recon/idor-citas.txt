@@ -1,0 +1,16 @@
+{
+  "fecha": "2026-01-12", 
+  "id": 1, 
+  "medico": "Dra. Garcia", 
+  "motivo": "Revision cardiologica", 
+  "paciente": "Ana Ruiz", 
+  "propietario": "paciente1"
+}
+{
+  "fecha": "2026-01-13", 
+  "id": 2, 
+  "medico": "Dra. Garcia", 
+  "motivo": "Analitica VIH", 
+  "paciente": "Luis Mora", 
+  "propietario": "paciente2"
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "fecha": "2026-02-01", 
+    "medico": "Dr. Pons", 
+    "motivo": "Salud mental", 
+    "paciente": "Ana Ruiz"
+  }, 
+  {
+    "fecha": "2026-01-12", 
+    "medico": "Dra. Garcia", 
+    "motivo": "Revision cardiologica", 
+    "paciente": "Ana Ruiz"
+  }, 
+  {
+    "fecha": "2026-01-13", 
+    "medico": "Dra. Garcia", 
+    "motivo": "Analitica VIH", 
+    "paciente": "Luis Mora"
+  }, 
+  {
+    "fecha": "admin", 
+    "medico": "SuperPass2024!", 
+    "motivo": "admin@medicita.local", 
+    "paciente": "admin"
+  }, 
+  {
+    "fecha": "medico", 
+    "medico": "garcia123", 
+    "motivo": "garcia@medicita.local", 
+    "paciente": "dra.garcia"
+  }, 
+  {
+    "fecha": "paciente", 
+    "medico": "paciente1", 
+    "motivo": "ana@correo.local", 
+    "paciente": "paciente1"
+  }, 
+  {
+    "fecha": "paciente", 
+    "medico": "qwerty", 
+    "motivo": "luis@correo.local", 
+    "paciente": "paciente2"
+  }
+]
